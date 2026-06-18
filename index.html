@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday 🎂</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="mainBody">
+
+
+<!-- Tap to start -->
+<div id="tapText">🎶 Tap anywhere for surprise 🎶</div>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="music2.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Canvas (hearts/confetti if used) -->
+<canvas id="confetti"></canvas>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <h1 class="name">🎉 Happy Birthday <span>Shrutiiiii</span> 🎉</h1>
+    <h2>To My Special Buddy 💖</h2>
+
+    <div id="countdown">3</div>
+
+    <p class="wish" id="typing"></p>
+
+    <h3>💫 Some Beautiful Memories 💫</h3>
+
+    <!-- Scroll Down Arrow -->
+
+
+<!-- Final Trigger Box -->
+<div id="finalTrigger">
+    💝 Tap here for the final message
+</div>
+
+<!-- Final Message Box -->
+<div id="finalBox">
+    <p id="finalTyping"></p>
+</div>
+
+
+    <!-- Gallery (only 4 images as decided) -->
+    <div class="gallery">
+        <img src="s1.JPG" alt="Memory 1">
+        <img src="s2.JPG" alt="Memory 2">
+        <img src="s9.JPG" alt="Memory 3">
+        <img src="s11.JPG" alt="Memory 4">
+    </div>
+<div class="slide">
+        
+    <p class="from">
+        With lots of love ❤️ <br> — Sunil
+    </p>
+
+</div>
+
+<!-- IMAGE POPUP / SLIDER (NORMAL – NO BLUR) -->
+<div id="imagePopup">
+    <!-- Slider structure (JS se control hoga) -->
+    <div class="slider">
+        <div class="slide active"><img src="s5.JPG"></div>
+        <div class="slide"><img src="s1.JPG"></div>
+        <div class="slide"><img src="s2.JPG"></div>
+        <div class="slide"><img src="s3.JPG"></div>
+        <div class="slide"><img src="s12.JPG"></div>
+<div class="slide">
+        <video autoplay loop muted playsinline>
+            <source src="v1.mp4" type="video/mp4">
+        </video>
+    </div>
+        <div class="overlay-text">
+            🎉 Happy Birthday Bhondu 💖
+        </div>
+    </div>
+</div>
+
+<!-- SURPRISE POPUP -->
+<div id="popup">
+    <div class="popup-box">
+        🎁 Surprise! <br><br>
+        You are truly special 💖 <br>
+        Never stop smiling ✨
+        <br><br>
+        <button onclick="closePopup()">💝</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
